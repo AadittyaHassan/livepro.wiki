@@ -6,7 +6,6 @@ Sphinx is used for creating  documentation
 
 [Generate docuementation from python source codes](https://www.youtube.com/watch?v=PJ9nM7HoQ-Y)
 
-### HTML Documentation:
 
 
 
