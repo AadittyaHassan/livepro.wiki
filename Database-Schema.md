@@ -1,0 +1,1 @@
+![](https://github.com/AadittyaHassan/livepro/blob/main/UI/Database%20Schema.jpg)
