@@ -1,1 +1,1 @@
-![](https://github.com/AadittyaHassan/livepro/blob/main/UI/Database%20Schema.jpg)
+![](https://github.com/AadittyaHassan/livepro/blob/master/files/240721277_826743891362538_8457901515110084835_n.png)
